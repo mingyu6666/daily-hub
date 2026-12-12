@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
@@ -38,28 +38,28 @@
       "summary": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。"
     },
     {
+      "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+      "link": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "summary": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。"
+    },
+    {
       "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
       "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC中文",
       "summary": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。"
     },
     {
-      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
-      "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "summary": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。"
-    },
-    {
-      "title": "艾森科特成為以色列新總理 將如何改變這個國家？",
-      "link": "https://www.bbc.com/zhongwen/articles/cwp83ldeym1xo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "summary": "這位前軍方首長率領以色列史上最多元化的執政聯盟，將內塔尼亞胡趕下台。"
-    },
-    {
       "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
       "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC中文",
       "summary": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」"
+    },
+    {
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "summary": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。"
     }
   ]
 }
